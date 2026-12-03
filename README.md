@@ -1,6 +1,6 @@
 # Hello, I'm [Vinusanjay P.G] 👋  
 
-### 🔌 Embedded Engineer | 💻 Progressive Strategist |   
+### 🔌 VLSI Design| 💻 Progressive Strategist |   
 
 🚀 Exploring the realms of [Electronics,Cloud Computing,Designing]  
 🎯 Turning innovation into reality with advanced technology. 
@@ -8,7 +8,7 @@
 ---
 
 ## 👩‍💻 About Me  
-I am a Progressive Strategist with a passion for seamlessly bridging hardware and software.As an Embedded Engineer, I specialize in problem-solving and have gained expertise in **Python programming, cloud computing, and UI/UX design**. My focus is on developing **innovative and efficient solutions** that integrate both hardware and software seamlessly.  
+I am a Progressive Strategist with a passion for seamlessly bridging hardware and software.I want to step in the design and fabrication of chips and want to design them and learning a lot about semiconductor.
 
 ## 🔧 Projects
 🚌**Smart Bus using RFID** 
@@ -30,8 +30,10 @@ processing algorithms to facilitate mulltiple process.
 
 WanderWise is an intelligent travel planning and booking platform that offers personalized itineraries, seamless reservations, and smart recommendation and enhances your travel experience with AI-driven insights, cost-effective deals, and hassle-free trip management.
 
+Low Power Systolic Array MAC unit with Mixed Precision 
+
 ---
-## 💻 Internships
+## 💻 Internshps
 
 - 🛠️**Virtual Internship on Embedded Systemswith AI & IoT |
 National Small Industries Corporation| 2022**
@@ -44,15 +46,15 @@ National Small Industries Corporation| 2022**
 - 🏅 **Salesforce AI Associate Certfication**  
 - 🏅 **Salesforce AI Specialist Certification** 
 - 🏅 **Oracle Cloud Infrastructure 2024 Generative AI Certified Professional**
+- 
 - 🏆 **Winner in an Ideathon**
-
----
+- Presented Paper on Industrial Engineering Journal on the title of Deisgn Thinking Bases Systematic Railway Gate System Using Arduino 
 
 ## 🛠 Skill Stack  
-🔹 **Language:** [Python]  
-🔹 **Tools:** [Proteus & Figma]  
-🔹 **Cloud & AI:** [Amazon Web Services]  
-🔹 **Special Interests:** [Artificial Intelligence with Embedded Systems and IoT]
+🔹 **Language:** Verilog,System Verilog
+🔹 **Tools:** EDA Playground,Cadence Virtuos
+🔹 **Scripting:Linux,Python
+
 
 ---
 
